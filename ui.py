@@ -5,6 +5,7 @@ Usage:
 Then open http://127.0.0.1:8000 in your browser.
 """
 import json
+import os
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -56,6 +57,7 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    host, port = "127.0.0.1", 8000
+    host = "0.0.0.0" if os.getenv("PORT") else "127.0.0.1"
+    port = int(os.getenv("PORT", "8000"))
     print(f"Crossword viewer running at http://{host}:{port}  (Ctrl+C to stop)")
     ThreadingHTTPServer((host, port), Handler).serve_forever()
