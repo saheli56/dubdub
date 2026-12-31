@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "DOMESTIC#",
+    "####P###P",
+    "#SCHEME#O",
+    "B###N###L",
+    "O#C#DELHI",
+    "O#H#I###T",
+    "SCIENCE#I",
+    "T#N#G###C",
+    "##A#####S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "DOMESTIC",
+      "clue": "Relating to one's own country",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What Should Be Local in AI? Global Technology, Domestic Needs - ORF Middle East",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2NLTEFKMm56ZXlINHc2eVFnaC1EMTY0ekZqcGpqcnlpakJGV2pqRzFaWjBCYVdSaHlKV01YSUJHbDVqSGhYV1lPb2tBRDZMSmNzRFJlb0ZzT0IwemZqc2pqcGdVTlFWS1V4dmNuUGJTSzJzTWRmQWw4THV5amw5d3ZKUzNJbjEta3FuMi0wbUE?oc=5",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SPENDING",
+      "clue": "Action of paying out money",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China plans to boost spending next year to prop up economy - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "POLITICS",
+      "clue": "Activities associated with governance",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina’s Return Gambit: The Politics of Legitimacy and Survival - orfonline.org",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3JuMW9hc2ptMWZZWlBTb1VyM1dMbzZ4VlIzMmZjNllDZ0NMOTVVbzRDS2liTVhqV3NhQ2xLenRmZjNkZTUwMjdBQ1RTR3VEcDQxZGpsSnU2TEctdWU3U0VUdmp1N01fWWhDOFY2OXp6N0xveGFWb1QzRjlleGg4aHZnWHR0cmZ3aEFoVnpoTUtDZTNnUTFDcnlpOWRpaVNzeGdld2JTRQ?oc=5",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SCHEME",
+      "clue": "An official plan or program",
+      "topic": "current_affairs",
+      "source": {
+        "title": "TDB-DST announces 23 Projects under Second Cohort of RDI Scheme, Committing ₹1,214.33 Crore in Support - Press Information Bureau",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUzlndkFhUmxDLXpMVWdzUEhWTXhaZHJxRy1xVGR1SENUeHp4YTBWZVgxN284X0lsMzFFTU9SRmhyRmNmUmUxRnpobmRUWnp6U0NiWnNta0dmVGh1TUpzelRRU1VZVy1xam0tcWs5N0xVcmpLaUhFaXc5d19xVjREeQ?oc=5",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "BOOST",
+      "clue": "To help or increase something",
+      "topic": "sports",
+      "source": {
+        "title": "China plans to boost spending next year to prop up economy - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "CHINA",
+      "clue": "Asian nation planning economic boosts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China plans to boost spending next year to prop up economy - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "DELHI",
+      "clue": "Capital city celebrating Christmas",
+      "topic": "entertainment",
+      "source": {
+        "title": "Delhi Celebrates Warm Christmas, Weather Body Warns Of Change Soon - NDTV",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObENJaGY4SGtJNjFuUk1mQ2hxNnlvdG5kRk5ISW5uZWRqNTFXUlJZN3JMajVfUkFxYVRGV0VLNzdqdkxpNDk2aW9rTXdmdXZPMGpBMkczcVl2Vk1PZ0pEMTJCbWRXSXlMYzhqUURCV0pDNS1Od3VvNmQ1NjZ0VjR0V21ob2NIUm1WaFBYemFBdDQ4MVVJV1VVYkszS1NCVUVTX045UUpub2ZhWUdWRXhR0gG3AUFVX3lxTE10dUlKVnVxbUFfMDZvcGo3WUoxQUpOT1BSeFlUMkEtZEluT1M0SlBXbTBSYm5CTWxkLWJ0VVpLbDNCQVpmQkNaWm5sOGJBeVdGcDhFZzFyNW5UcU5XaWd1Y2pmNzFOMEw1ZE0tMk1heVR0QWh2aXQyTF9tQjZyVzV1cUhnSHhEMGV0d2pDR3dLd0xHdVpYYndRWnRwTGtJZk9wdDJ0cV85TVFVbFJMLXA3OVNMUC1Qbw?oc=5",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SCIENCE",
+      "clue": "Systematic study of the physical world",
+      "topic": "other",
+      "source": {
+        "title": "19th-century roots of contemporary political science - Britannica",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ281Q1Z5WVM4ZGdoazJ1R201c2JnbTZMUXNZa2hDS1FqM0RFSGxIcC0xMkppeFhDdGtZUUxIZVZCeE0zMGwxREI2YWo1SGhfbm5EbVpKNDBXS1lkYmxhcEs0MzZtN2VFUURaM1FaZzhpZGdTY0ljQVR2ZmRfMHlpdEsxVzNzVWxRSnpSTXBWbWhxYzNUdlRZdV9ZVlZ4RkJWZk9MdW5B?oc=5",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BOOST"
+        },
+        {
+          "word": "1A",
+          "guess": "DOMESTIC"
+        },
+        {
+          "word": "2D",
+          "guess": "SPENDING"
+        },
+        {
+          "word": "3D",
+          "guess": "POLITICS"
+        },
+        {
+          "word": "4A",
+          "guess": "SCHEME"
+        },
+        {
+          "word": "6D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "8A",
+          "guess": "SCIENCE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1A",
+          "guess": "DOMESTIC"
+        },
+        {
+          "word": "2D",
+          "guess": "SPENDING"
+        },
+        {
+          "word": "3D",
+          "guess": "POLITICS"
+        },
+        {
+          "word": "4A",
+          "guess": "SCHEME"
+        },
+        {
+          "word": "5D",
+          "guess": "BOOST"
+        },
+        {
+          "word": "6D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "8A",
+          "guess": "SCIENCE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DOMESTIC"
+        },
+        {
+          "word": "2D",
+          "guess": "SPENDING"
+        },
+        {
+          "word": "3D",
+          "guess": "POLITICS"
+        },
+        {
+          "word": "4A",
+          "guess": "SCHEME"
+        },
+        {
+          "word": "6D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5D",
+          "guess": "BOOST"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "8A",
+          "guess": "SCIENCE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

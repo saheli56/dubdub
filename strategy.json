@@ -1,5 +1,5 @@
 {
-  "round_completed": 1,
+  "round_completed": 5,
   "topic_targets": {
     "sports": 2,
     "entertainment": 2,
@@ -7,14 +7,19 @@
     "other": 2
   },
   "clue_difficulty": {
-    "sports": "medium",
-    "entertainment": "medium",
+    "sports": "hard",
+    "entertainment": "hard",
     "current_affairs": "hard",
     "other": "medium"
   },
-  "clue_style": "Write more challenging clues using clever wordplay, subtle definitions, and mild misdirection to reduce the solve rate.",
+  "clue_style": "Incorporate complex wordplay, multi-layered definitions, and high-difficulty phrasing across sports, entertainment, and current affairs to lower solve rates, while keeping 'other' at a medium, accessible level.",
   "notes": [
     "Shifted all clue difficulties to 'easy' and simplified the clue style to help low-scoring personas solve more words.",
-    "Balanced topic distribution to two per category, increased clue difficulty to medium and hard, and adopted a more nuanced, wordplay-driven clue style to lower the solve count to the target range of 5-6."
+    "Balanced topic distribution to two per category, increased clue difficulty to medium and hard, and adopted a more nuanced, wordplay-driven clue style to lower the solve count to the target range of 5-6.",
+    "Set all clue difficulties to easy, simplified the clue-writing style to be completely direct and transparent, and enforced a strict 2-2-2-2 topic distribution.",
+    "Raised clue difficulties to hard, introduced a cryptic and wordplay-driven clue style, and restored the strict 2-2-2-2 topic distribution to challenge all personas down to the 5-6 solve target.",
+    "Adjusted clue difficulty to medium, simplified the clue style for better accessibility, and enforced the strict 2-2-2-2 topic distribution.",
+    "Re-established the strict 2-2-2-2 topic distribution, raised clue difficulties to hard for three categories to challenge high scorers, and kept other at medium for accessibility.",
+    "Strictly re-enforced the 2-2-2-2 topic distribution across all four categories, maintaining hard difficulties for three domains and medium for 'other' to precisely target the 5-6 solve range."
   ]
 }

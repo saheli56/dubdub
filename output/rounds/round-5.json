@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-27",
+  "grid": [
+    "AUSTRALIA",
+    "##C###O##",
+    "#WEEKEND#",
+    "##N###G##",
+    "SWEEP#D##",
+    "K#####I##",
+    "I#ADVENT#",
+    "L#####G##",
+    "LUNAR####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "AUSTRALIA",
+      "clue": "Southern nation facing economic clouds",
+      "topic": "current_affairs",
+      "source": {
+        "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027? - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3Y1NzFUZnFZYUhuZUZWRy1aajZENUs5d0xEaVF6VVRBcTl0SXlzVk5KYWtHQi1WaUxObHFNMnV4eVM3RkhWZDZUNFNoX1Q4NkRuYzBEUkxXME1PRW5zOEM5S09oVWtlWU9MdGJ2SGgxSXB3Q1pHTXcxcUdJelFrN3F4R19tY3g5T2VqQjlZVnpkWUJLQkdFSWgwSzNuR240T2tjOQ?oc=5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SCENE",
+      "clue": "Flicker edited out after nationalist uproar",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYklSZ2p2SjNDUkxYUzJlcTYzZ2FBU3g1Z083bHV3bk5pTGU1VExtSm5hV2p2dzBVdllITXlMOUxmVWtHYk05QkxaaWw2aDQ3ck5hM09NV0I4OFpMLWpEczktdDdjaDhkNmszSFpOT3pJTEE5SS1TcUpUb2t2Rm9pcU9UbC1qcXZZSHl0WUsyU3BnekRnWl9KdllHSXBRblo2NDF6WGsyUUNsOG1naHpWajJR?oc=5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "LONGDING",
+      "clue": "Home district of talented singing sisters",
+      "topic": "entertainment",
+      "source": {
+        "title": "Meet Longding’s singing sisters—Instagram is their stage, Bollywood their teacher - ThePrint",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEQ1MWlIdEFZQ2kxZ3Yya3R1S1ROSU9mVU9TdmVtTEpaQnVMU2lKdEs5NEI0RE0zNkItY0VheXNOWEE4ZEFaS1ZCN1JYdWN5bk1ndExtSWE0WF9mUEVRVTJXbkZXdWVBSWF1em1FY1haQ2pyaFdkd3M5WnFCdmoyQUc5V2VmTmd4eGptN3lUSnJ3dE5LU1pxbzhDWFduVGhmTEs3M0VaWdIBrAFBVV95cUxNRDJHMVpjNU1kcVpZa3dSOGlqRXRlY2FmUFl4cURSOU0wZHpuX0I5dUs2RlhHRTNXODh3MTV1RTZhYmRYSXZTcnZudWV1T0pVajMxcTUxVzhJc3BBdHFtZUxoY3NTLTU1WGE3UVhuTk1UaW5OYWJGTEdHTU5HdndfZHRkaGtuMVhsRkFCMEFOSGZZSmpKaExSVFoyVTlFT0F0MzdNRTg5c0xFX09r?oc=5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "WEEKEND",
+      "clue": "Opening launch period for box office records",
+      "topic": "entertainment",
+      "source": {
+        "title": "King: All The Box Office Records Broken By Shah Rukh Khan's Film In Opening Weekend - NDTV",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUw5RWdtei1fUmRqNWN2aTRhb0MyR21UQU1DNnRGN2J1dGpqMnJGYlZYV3FnZ3JiaGs4YkdkNWw0UkJxTXhKMTJKR2p5Xzc1X21yWlI1RmpxS20wRS1KY0FnZHBpYmxLS3VZNlVNWnNHUk1pblhCU2h3T1RiUWVnN1ozVVZudFRUeG9mbldhYnlRbGhSeS1nZVlmZnRRbFkzTG5hZ3BYY25tLTJ2R0d4d1ZHNVE2UHNsY000RmxRemtKTEXSAcsBQVVfeXFMTUhyTF91VGtLVml6Ykw3M2x3eFpSZ29rV18xRVJNTjJVdFlCVUt1Tl9WdzhjUjFZNDhIQ0xjTDliakljUHBWVFdiWnhwbDlHbGhMQ09TckRTOTlOdnVNOFlFaHpVV3ZsWVd2S3ZjZ2xfY19fUzlHTFNLV1o4SHNJN2U3UFVNelpDRnB5WUNiVHY5WDFiNEpyNGxFazlTM1ozMFd6VDVyLTVLeEtzTklKelE0eXNFTFh4SFlKRk9ubFRHVklRWDJQb3lNUVU?oc=5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SWEEP",
+      "clue": "Comprehensive clean series victory",
+      "topic": "sports",
+      "source": {
+        "title": "India win high-scoring 3rd T20 to sweep cricket series against Sri Lanka - Arab News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWjE5RmNZU0NUUklhRUVLWHpWdEh5TndNMlNOcjRXcHJIT3lIcFBHVTd6MmxhLW1IbWRMZk5TLUwzdUt3M0hsNklwREtuaE16VDcySVVETE5rWTBjZy1FWlZaRFBpV2Y4cjZJZ1VXN0J2bVRXRFFRRk45Yk5xREJWeWp0aFAxSmtvd0J1MFZkN2I3S3dzN1lETVlpdk5ZODczVng3NGd6Wm5aV0FNelhjWWQxOA?oc=5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "SKILL",
+      "clue": "Talent acquisition driving holiday itineraries",
+      "topic": "other",
+      "source": {
+        "title": "Skillcations: Why learning a new skill is the biggest travel trend for 2027 - The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNalc5WW1OWTVsRXNRc2xDbVZ1WnNfYnZXTDUxVTgwWW0xV2JGUlJLOFpZQWdQOHBxN3U2QkdpbF9Lb0ZEQkhYSngwSFo3cFJTTmRLX2YwTHZLZEtETEZ2YXVCSEpEY3dSUU9scWNSRzZwMC1BbnVJSlE1WHIxMlhqc29wbzlOZzJ6TG5GTF9FS2xGRWZkajVGaGYyWndXZVVMeUlIdllnT1NJYmRXS2V0YzFXVGpiam04QVl4NDVVRGc2NG5lYUVtTWUyLXR6QXBZRERNem9kcjjSAd8BQVVfeXFMTXZ0WEh5MzZrSWtZY0J6QnJZa0lfYkQ3M3RJZWJYVjUwTE9vUVB6a3BVOUo0TmE1WThUVm5JMUc4V3NfVFF3TU82aXpxck1mODlRc1g3Z01DSUpHRjVralN2TmQ2WDJNSF9yRHYzYUExTXhfMlNJNjVPcnMzdktxbXhMZVVYMFdVa1lQbTFHbUhNLTJJUzBtTlg1UWVOS3NJOG9GNGVUSnNDbHY0cWJXTWEtbjAzNElNOXU3OHZJU0lCamw3UHZJSjZINU13b3JQZm9GLWZFRXlwTUlTTUo3QQ?oc=5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "ADVENT",
+      "clue": "Pre-Christmas season marked by Mumbai parish music",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pauline Sisters Bring Advent Message to Mumbai Parish through Music and Nativity Tableau - Radio Veritas Asia",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObUI0eWx2NEdCdkl2b0tvbXdyaDh6Ums4Q0hIb1h3WnJUMjZqX2tCbW9tY0hTVWNwWGZCaEFNTzQwR2VNVk1EUzZub0NfOWt5QmZfSUJRMC1FS3VlcDhxRm15bHpaZ1gtMVlCdWNuUFRpYVQ0SDQ2VjFwb0xVckJSeG9wdEJya3NKRE9HeGxEeGV2SWNtM1NMRlB3NzRQVTlReWlLRzFTZWNPLS1TT1ByWXltUm1Xdi1LMGRr?oc=5",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "LUNAR",
+      "clue": "Relating to earth's silvery satellite science",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Science and technology for the Moon - ESA",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMERLOHY3VTQ3RjBVSjN6UFNWalBMS2VwakNLNk04UFVZRG16QWh1QnlJbS1TcS1ySklMSTFTZlhWX3RKM3p2cWFBNTdKM0dVcFVxY3NaWDBUNi01X3k4M21OZmVZeTU3OHNoWjBqcEJIM3lnRUNyQTYyYzFPY1hkMzN5QUgtS1g4cVRLblRtNzVnZkRELW1JMG9UTFZ5OTF6ZHA4YnRnMmc3eDEtRUVkR0lTcVNLcVp2eGdnVmw3bXZtdw?oc=5",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "1A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "2D",
+          "guess": "SCENE"
+        },
+        {
+          "word": "3D",
+          "guess": "LONGDING"
+        },
+        {
+          "word": "4A",
+          "guess": "WEEKEND"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "ADVENT"
+        },
+        {
+          "word": "7A",
+          "guess": "LUNAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SCENE"
+        },
+        {
+          "word": "3D",
+          "guess": "LONGDING"
+        },
+        {
+          "word": "4A",
+          "guess": "WEEKEND"
+        },
+        {
+          "word": "6A",
+          "guess": "ADVENT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "LUNAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "7A",
+          "guess": "LUNAR"
+        },
+        {
+          "word": "2D",
+          "guess": "SCENE"
+        },
+        {
+          "word": "3D",
+          "guess": "LONGDING"
+        },
+        {
+          "word": "4A",
+          "guess": "WEEKEND"
+        },
+        {
+          "word": "5A",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "ADVENT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

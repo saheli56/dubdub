@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "AVALANCHE",
+    "######O##",
+    "#L#AGENT#",
+    "#U####G#B",
+    "#G#HORROR",
+    "#G####E#E",
+    "DANGERS#A",
+    "#G####S#C",
+    "HEALTH##H"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "AVALANCHE",
+      "clue": "Sudden sliding mass of snow trapping soldiers",
+      "topic": "other",
+      "source": {
+        "title": "Avalanche kills four soldiers in Indian-administered Kashmir - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXotZllMX0gwcmNrdENSVDZzdFRNa2k0LXJvdndnd3BPb015MzlCQWdibmdNdDdYRWdYdnZOZlFKVHpYS2Z6ZmRoczRTLVNld0lPTXBQdDU1c0llQVl1TWtFWnp1M21fclJCTEc3ODdHbjRGSk1fS21BczVUb2w2VnRQNkZLUElPdzJNT1lXZmgwMDlKV0UtMU4wLVpQNTVMdFF5MdIBqgFBVV95cUxQTVhNVlJEOXRuU1o5c0dWcWJjRldvRTdpNU5VWW12NHpwMmFVb2pHUzBlamYySmVlaHhEbnY4NnVRdks2OTVMbkFZdXZwZzBleGYxOXlrRHlzcFFja1BUcHZESmg1eHFBOVhhMjJOSVE3Y253eWpTY1F5R2NZazUydEFwQ1FxUDBUdU5HaGoxZ1ExcHh3VnJ6NzVyRnU3Z0NsSEhSOHJ4Q2d3dw?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CONGRESS",
+      "clue": "Political party whose leaders met with a fast bowler's spouse",
+      "topic": "current_affairs",
+      "source": {
+        "title": "As Mohammed Shami Enters Politics, His Estranged Wife Meets Congress Leaders - NDTV",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNW16eHpscXM3TnVCd19TRXlCWnl5a3k1dGFZQXZwb0dkdExnU3RweXBlNEVST2lLWWxyMEJqQVZXMkcydFA5OWNSbE1HeEtZdVBJTWk1LWtDR3JfUDNXenhVYmc4dGU3TDZlRVZLdlc2Rkc1TG5YbzBsSko4OUlGVTFESkJVQjU3czF4UWlMVldpSWwwWWhfcExWRnpMd0NLY0VZLVhvUTd0bTFNdFY1alRZb1BKaHfSAb8BQVVfeXFMTXdfV0YyQ1JhZVZGQWpfcHFYWWZjREgzNUtoUERZUkdvTWI0dVVCNnZELU1DM1NUbmIzUTB3bWtvQ2RONXpaN2tVemp3emlZM0hTQWRHeVFLcFozc0FTeG9sdnhtZS1HMl94VXV0Z2xNcEFMcHFUcnllMlNtLXhrLVJnVi1FTTVhWXp5SWlWMDdYM1NiSDM5VWVGSk9FZ3FTSGstOFFkZWZBR3pyYi1Ra1NJMjNwMVM5dFlDaGtJdWc?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "LUGGAGE",
+      "clue": "Suitcases and bags packed for a trip",
+      "topic": "other",
+      "source": {
+        "title": "What’s in the Travel Bag? - Aditya Birla Group",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYaFJQNFVtczRhVlhPN2tOdHFlWk04WjNyaEwteWdwa1J4R1JheUdBUy1QOGxBV2NxLTNIc19oVWVfQkpBMDI5UnR5b0JrSnZqVFlkblM1UGNlZlJyQ3VEMkdjSjFacWxJbzVYUTh2dkw2N1pL?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "AGENT",
+      "clue": "Operative or intermediary hired by an intelligence service",
+      "topic": "other",
+      "source": {
+        "title": "Booking flights for spies: Mossad is hiring a travel agent - Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kSGRPUXNqUjdNTWptX045OEQtMTFIVV9aOUhSTkVXTEROakpBdGxPV3lkSUZVS0F6T0Q2UDZBbXAwRHJWOEgxbVVXMDJfTUtQdjhJdXlaUQ?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "BREACH",
+      "clue": "Infraction of the Code of Conduct by a batter",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa batter fined for Code of Conduct breach | ICC World Test Championship - ICC",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOREpvMmlEXzNqaXhiUnNrZWVlbVV6UTM2RjZFZTRIblR1ekw1VnlNb0VBWmVrdHQyZUdiX2kxY1BEazlINmpjR1pNMWk1VkRtcXlfUWp5VEF4SFlYUFNnaWw5RzVfYlFDeU91SGYxRTlNRWxjSk8xUU44Qk91MDl5SXVEOVBQZm1xYTI3bkI5d0h4bmROYkc0a0xleFJwTlNDazUwbi1BUXdOTGpmaVFDNWU4Y3QtWTRQM0dwcG1B?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "HORROR",
+      "clue": "Frightening film genre facing certification refusal",
+      "topic": "entertainment",
+      "source": {
+        "title": "SHOCKING: CBFC finds Werwulf ‘not suitable for viewing in India’; the INSIDE STORY behind the outright refusal to certify Robert Eggers’ horror film - Bollywood Hungama",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSDB2OE5Lanl5LUpYMVVKRXZxSVczLUw4WVBfanNjTmNRNEs0VE9FNGNWdGdOQUdwYVFqYmt4NmZ3dG5LRFJkZUg3NUJHMElWWnQzYXViMGt5LWdQQ3gzQkppQV9XX01aUV84WHVRNlNlVy02MXFsTGpRRzRhZjFZdFkyT1lrdTRVMGlUT3pLMFNkX1NKZjdOMXpmQWI4Ulo2dFc4MTkyZEpXd3dqWXR4WjhNN0tWOVZOVUNUd2VFZlJvcjlkYWwzNWZkYVUybnF5em5WSWJ6UmZGcFFaTldhTzhiLU9ZVFptT2VjSjR6MHl0aVo4eUhRNG5pczV4Rzc2X3dGdkZrOGZrOTdXa3dWNElUNjVMVHdCSVN1ZtIBogJBVV95cUxOYzBQdlF6TDYzMWdxdTBmWUxTd20zMVJvWVFHU01uSkxpZzBWYVlVbmJSdTB5NTk3eVN1bjhXRjdRYjlRRkl6elFPLUg0bTJWcHhtdHJSVFRUdi1WYllXQTZYaGRFRHdMQU1VbnlYRGZKbV9uQ2tSMjFuQ0tzUHlGNlJDUGMzcEVJc2IxdGRYRm9aa3ZrYkFSWE5DNGJGV3dBcUNZUzc3T1J0NDJDREdvWjhDZzd0aWh0M3RwQTI3a2NwTDFrbEllNG5aUUJGUFFOSHl0cnRhMUotVkpxRG9KWVBjQXVEanFEanktbGVKRHBDSVJpUmZIbmh1c0Q1VUI5UWhiXzNWcklLMHJqSlNlSFo5Ti1vRXB5NXl4anB6THVOZw?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DANGERS",
+      "clue": "Impending economic pitfalls looming ahead",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After a year of shocks, 5 dangers loom for the economy in 2027 - DW.com",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96cXl2VUxoZWpJT2ctcm1aLVRzd3Y4WnY0aWpQUTBKTFpRT1JuNXBna1NucXNpTjlFcnFueE1yMWgtSFRxNm5ObVhCNlRjeTd0ZjByVDQ4dmI5clgwbVAzZVhsOGd0djZtak1rekt3WTNoZ9IBckFVX3lxTE9ScHJkaWxFYk8yZWtjR1BQWm9MN1EtVFdOa3FMRmZlTEhqQ1VNLUdpdmItYTkwRjRyRDJoenJXdklnOFZFX2dkcWFNWDRteElwTF9HaTNGQVpuZkN3aEE3YldLU2R6ekhXY0pfb0RJRTB0dw?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HEALTH",
+      "clue": "Well-being status subject to a cold weather warning",
+      "topic": "other",
+      "source": {
+        "title": "Cold weather health alert issued across South East - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FRVZRU0JRYUN2NmlWM2UySWdVcF9BRmU0a3ByWkxSV1d3amloSHZHWTV5RVc2YkpkeU5PM3hnVXY0MzZ5NmVaNFVZTG96SHV4VmZLOUpiZlBxa2c?oc=5",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "BREACH"
+        },
+        {
+          "word": "1A",
+          "guess": "AVALANCHE"
+        },
+        {
+          "word": "2D",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "3D",
+          "guess": "LUGGAGE"
+        },
+        {
+          "word": "4A",
+          "guess": "AGENT"
+        },
+        {
+          "word": "6A",
+          "guess": "HORROR"
+        },
+        {
+          "word": "7A",
+          "guess": "DANGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "HEALTH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "HORROR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "7A",
+          "guess": "DANGERS"
+        },
+        {
+          "word": "1A",
+          "guess": "AVALANCHE"
+        },
+        {
+          "word": "3D",
+          "guess": "BAGGAGE"
+        },
+        {
+          "word": "4A",
+          "guess": "AGENT"
+        },
+        {
+          "word": "5D",
+          "guess": "BREACH"
+        },
+        {
+          "word": "6A",
+          "guess": "HORROR"
+        },
+        {
+          "word": "8A",
+          "guess": "HEALTH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

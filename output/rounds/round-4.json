@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-26",
+  "grid": [
+    "BOXOFFICE",
+    "#######H#",
+    "#JUMANJI#",
+    "#######N#",
+    "#L#DURGA#",
+    "#E###A###",
+    "#E###D###",
+    "#L###AMIT",
+    "RANBIR###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BOXOFFICE",
+      "clue": "Where movie ticket sales and records are tracked",
+      "topic": "entertainment",
+      "source": {
+        "title": "King creates box office history with Bollywood’s biggest-ever Christmas Day collection - Bollywood Hungama",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlExazNGZXRxTkR6RHlaMVM1TE9JWlNuUzRBQWw2UFB5ckw5YUV3b2xicENKMnpod01WSWZGQkpVRktZUm5XVEd2dEVpY0JCdENxWk8xM0NOcmUzY3BKdy1WdU5ITkhoWUlSQ2tURGhjTFNTNkh4eGhLZklPSzZ2cGR6M3VMbERqbTM4amcwdkN5VlZfZmpFcloyWHdfVk52MXpQQThrUDZkeHZfY051SS1FYU1YRm8zNXd4X2NsWWdlZkwtLXVfM3NqaU9YUdIB0wFBVV95cUxQbkRXZWNpd0JrX3BNb0FBaHA4STVkMl92bjd5T2pMbUJmV3FBZnBGX3JCTV9xVkJwQ2U2dWpKY0ozM2lnMm9UOUtCLWtRRGJoOW1wdy1VQi1jZjctdlVJaWdPaXVUSHJyMnZERXFZbzVCVVcxVG9VUWUxTU9nQjVRanVER1VReEZvck02Q3dHVTZsdGtPcUFJS2hfaURnMWlzWk5iSF9mamxxNVhvc18yckYyekRFcFRqek9oMF9LREd2V3dfSzYzaWV4M3VObVhkVndv?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "CHINA",
+      "clue": "Asian nation whose economic slowdown alarms Wall Street",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "JUMANJI",
+      "clue": "Hit adventure film franchise devouring box office numbers",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally - The Hollywood Reporter",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb3g3bExhNjducGNyaW5DWmgxOEVkel9Tc0ZNcGszdjVOT0haOWRXblZUSHNQX3NVam9UWmQ1b2NVV1N6Q3ZBVGNiNGlBNmdJMEtIQXlYRGRhX3djaF9uTjE0N2FWbE5lbERRRkVCblJlcTBhS3l3WlVTNGM1T0JfN3RlMEFqazVyQy02ZVdhQ0k5ZnBDbV8tWTlaZTlGZTZBbHFHQ3lBOVkxR2Q3X0x2WXJwNEtKYWpCeDAxTERkOA?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "LEELA",
+      "clue": "Luxury hotel brand charting a global push with a Dubai debut",
+      "topic": "other",
+      "source": {
+        "title": "Leela charts global push with Dubai debut, bets on domestic luxury travel - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkNKYURnSURqdGFLc2xqVnY3Mkk4MG9OeC1kcEFlSlpOQnRncEgzODlxZWxoVGk2X2ZhYjIyaWZLcnZaV1d0NndPUElVcWE3ZnFtQVJLdDhqU1hEcV9WbUhYNzgyeHNITDY4OTFndWhqMnFpYllTRThpVEtJTWhNbzlRZERWOE81WjNmcExuWklfNFpkTC1RZ2o2cXQyX2x3QWNWOHJFLXhRNDFnUy1fOHBpSmZ0LWpiNENDb0NmLTY4VGlnX0JEaWdRcm12bVVQQm4xRnV6VlTSAd4BQVVfeXFMUFBzekJVMFctRnc0d2RDYW5RMnhCZ1J4dmJramZBOGMtSXJRVWtZaktMdFpBNjlMak5BVHQ5V09yWTdZbGp2aEZtNWs4LTl2aFZoaXJPYV90Q1ZSOTRFY1dDUjZrRnFoaDdBdDV0a2ZNaGwzRlZHb3JDNUUxVWR1dUpFMTRreDM2NUNYQ2hSMWtuMmxnZmN6V3Izdlh4SVBPalY2SDVnZ05pcVFsTlJIU0VOTXpQLXAzOXRXZDFpYXdaUFkzV0xKNlVzWmRmTllfZG4wejI1UUJTYm9QY3FB?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "DURGA",
+      "clue": "Goddess whose depiction in a movie sequence sparked backlash",
+      "topic": "entertainment",
+      "source": {
+        "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash - The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMnkza2ZFMVVHS1NvOUc4YUpwM1pyYm1ZTnIzUFNuM3NNNGF0RzB0RjZnbm5HUXkyeHRLcTA5Y2R0enFaZTZfZm1aS2lMQVZyZE1OdjZiOGRNZ3dNZ0N4Y2YtRGNEWFZFVllWZkVrWmwydEZBcDJHOTZYOFhXanhpMXhOOFo3dVBwZmktUVZiRUhLRFNVSjliSUZuMHg1NlhuQ0NackQ5dHl5OWVYZnZqV1plRmgyRFJSTXdiY05rdzFvVFloamtlWDl2U25DODRxanBfcXJzMkJlT3lyaTV2ajNXaXVJaDZaZWJyUGpzU1NBRTNiaG9HMDhGQVRtY2pIdmfSAY8CQVVfeXFMTXl0Q0tiNzY1akdGbnlqcE82bkM4Rjdrc3NqcXdLUVZtTk1GZTBfd1lOeTYyekZvZmlncENhSEFTem1Wd0VJTlEzNVVxZTV3Um9xSUJSYWotYmFxWHU1X2hONW13VWFLbFJIbHVQcEx6dFQ5X3c0c1Y4RmZKZTZWcHpsQm9FX2VrUTJzQ3JEb195dmFzY3d2YWM1ZkU1VVpWOXR0SXBHeEdvTUJXUVpGaHhSTkwwenBoWEZKdUliVUtKeDlDX241SnVCWkhxVVF0VGdMM01vajI5NS1WUlhDUWZiY0hSZmY5aGljQVcwZUphdDVxX1U0MGlXZWE3WlV1M0lMT1ljSUpIeFJiY1Jwaw?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "RADAR",
+      "clue": "Tracking technology used to give Bengaluru clearer weather forecasts",
+      "topic": "other",
+      "source": {
+        "title": "Doppler radars to give Bengaluru clearer picture of unpredictable weather - Bangalore Mirror",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR1FHbnVZQlBkS21VdjhSNFRsdDBUTlVQNEQ2eE1oa3ZyblJhclFuUHVZU3YyQjhqbi1lLVc5bDlFV2ZoTFhFd0RIZ3hwcVVjY29rblA2YmttRFRiV1J5OUczWnBrVXdENnh5YXBZQnVxbURmbEZrcVJSaTRERzdpUndXT0FCNG4xOFhIeG1ZNkdVUDBfSUNJako2S3E0Rk9jR2FEX0N6ektaUGpEOWNGRi1vcFJnNnBlVTI4bVdodnBQaHFwa1FvTW10SkgxcFlLZWFPM3F5azlfWU1lYmktMmFFZGoyX2doanfSAe8BQVVfeXFMTkZlM2lwbmM5TWtBYXQxU3paMGhxSHlBekQxeFNSU2pxNWRmV2pWQzVNdmxGa3Q2TzVXZjhObnBOdWFZZ0p1dlMwM1hySUJQTm4ySXpOTDZScEYyYVJqSGp5WWRCeEFNOU0tNWtCSUpDVzdtVEw4R3E3TVNxMG1YdVpiUnpoR29uR3BoaEhFaER3UE9mMmRXcXZhd003Wk4xNWdvandBcU1IUDlfR1ZXLXJsVUpvazRFVDhadkVwbk5fbWpkNHZaQk5fSU5pSW1SemxyRTZYaWxEZ0N5QTFYdnZyLUdjWExITUNfS3R4OTQ?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "AMIT",
+      "clue": "Union leader laying foundation stone in Gujarat",
+      "topic": "other",
+      "source": {
+        "title": "Amit Shah lays foundation stone for new Gujarat Arts and Science College Building in Ahmedabad - DD News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWnlDajdfeHVteXdQQmM3MktWaTFFRFVtS3R5STNFUWZIMktqQTg5ampSdHBrcUgxMzJmaWhxSDhicldCeWJ6cFFlN2lseG1ianlBX0RXbU5zUFMydk16R29vN3E1N2VyaURiTXlEOVBGbE5DUDlVTTF4d2N0dExacTNUYzdZY2lqU0NYaDg2OTJZbHFWSTAwb3A5RGdCWWMwcmpPNjFuSVlzMV9TUmdrbmI3ZlFpYzduYWhZUA?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "RANBIR",
+      "clue": "Actor starring in Ramayana",
+      "topic": "entertainment",
+      "source": {
+        "title": "King vs Ramayana Box Office Collection Day 3: Ranbir Kapoor's Film Earns Nearly Double Shah Rukh Khan's Movie - NDTV",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNHlzYUcxZU94V3FuSTZOWUxCWmNCNW9GTjJFVktoMVQ4V25aU2htdXItTHptVVZoT0Z2MHFLWWhvODFQUVhVdURXSU5kV1NhOGpQQlN3ZzNJSm0zS1dCY3pqbTFJUWkyRk1ueFVJT0VjZlE5cXQ1YXZKeF9jckxvdXZBdkJ0VTdvWk9pQmNlVHRFMmEtSFVERGZOMjNuTlRXMEdSNzQtNkJkbTBFc0hENzRnSGVBRVVLVkdFZmctQWNNWkctWFB2WGM5ZHhOanRoNXdlSVI0bmJPWjJXZTNGRTlCS0LSAewBQVVfeXFMT1JwMjNiNWRGY1FGdlRFVWRpd0tOS1hCXzZlcVZlRDBOV3BTRkJ3RjJwem11SmtIb0YzQktEWHUwQ2tWODFFeEx0VEU3c2lXdk44TWMtd25zYnlsX1VHOE00MG5iUUtqTDhyeFFMa1dlZHA0bnM0cHZkZEpFSjJTTXdLYWlqMlI2R2NxMU1OWlRIU09TNGdBd3lmQ01DMTJSSnVYc2h5enFzYWVIOVFfZE1TbmZoYWVYTHUyX1ZCNkxRdHhVSjlkQXVlcUQ0MUxhUy1XNVMxS0hUYklDOUx5QUpIblp6aW1JZzc5OWM?oc=5",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BOXOFFICE"
+        },
+        {
+          "word": "2D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "3A",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "4D",
+          "guess": "LEELA"
+        },
+        {
+          "word": "5A",
+          "guess": "DURGA"
+        },
+        {
+          "word": "6D",
+          "guess": "RADAR"
+        },
+        {
+          "word": "7A",
+          "guess": "AMIT"
+        },
+        {
+          "word": "8A",
+          "guess": "RANBIR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BOXOFFICE"
+        },
+        {
+          "word": "3A",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "5A",
+          "guess": "DURGA"
+        },
+        {
+          "word": "8A",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "BOXOFFICE"
+        },
+        {
+          "word": "3A",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "4D",
+          "guess": "LEELA"
+        },
+        {
+          "word": "5A",
+          "guess": "DURGA"
+        },
+        {
+          "word": "6D",
+          "guess": "RADAR"
+        },
+        {
+          "word": "7A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "8A",
+          "guess": "RANBIR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "BENGALURU",
+    "O########",
+    "L#BUMRAH#",
+    "L#E###R#N",
+    "Y#N###I#E",
+    "W#G###J#E",
+    "O#A##GIFT",
+    "O#L###T#U",
+    "DAIKIN###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BENGALURU",
+      "clue": "Southern tech hub hosting a newly expanded retail travel space",
+      "topic": "other",
+      "source": {
+        "title": "Emirates expands retail presence in India with new Travel Stores in Bengaluru and Hyderabad - Travel Trade Journal",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWR2NnBIdV9KRUlQNnJqeC1lcklzTFZ6WTRjbHNxdGNXalN6QUtzVWlQMEJ3SkpIc2pFRzliczhqUDBtTmktQ1VpcEtBMWlYeXZ3bXdwb1VlUUZtSEp5N0VoMXI3a1Bza28zU0JWNGk3elhPdHl2alRCQWxiX1BJdUNWcWswTnAzRk4wVzlyV3BQUDcyRHlGSnVXdE1RYlVlc1V4NWRiQzhwS051T3BrNFRnOEMyLVJNWlo5NHBkSWY?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BOLLYWOOD",
+      "clue": "Domestic film industry celebrating high-grossing hits",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 7: Surpasses Bhooth Bangla To Become Bollywood's 7th Highest-Grossing Film Of 2026 - Koimoi",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbkxPWmdDTGJqakJ1MTFLMHY0bE1reWZrRnBfNEcwRUtpR0t0VGg0STZtdXo2cWVyV2NlOTkyNWt4MVFlNHFHc3ZHTTZrSjFXRmtNdlFlOVlvMnlvNHdqcGtNaEs0RlZzaldIdnpNYzFHVDJaWlh0OFQ4N24tVkx1dXNDVlMyd0NPU3BiUVpSMzA0eHVCMnM5ZlI3Y3VDaVBCbGpMSnJhaUxQNERFbnIxMzFUWlIzTlpyZ2RMdWFiaGlpQVA1bEdGcDFLSmRLUmI1M2lCSFFfLUtGNG03WTZn?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BUMRAH",
+      "clue": "Notable speedster absent from a 2026 Test lineup",
+      "topic": "sports",
+      "source": {
+        "title": "Test Cricket's Best Of 2026: No Bumrah! Who Made The Cut? - Rediff.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMXJUSXBiOXZtODJzMFRNcFFwblRQR0RlelZhalEtQXBRUlIzdHpfRXNzTVlkRnlJWTFmTUp3cGNHRW10Z3d5ZW04YURxQWJnZmduWV9lSEx2RDQ1RkZCVkxPOEE4b2VobXBmNzdyOFdVZndWcU5DY2p0UHJvcGxmOHB0cTZfWWE2czljaU4zc3pfTkJCVlNSaWQzdUFmd0JhSnEyR3Q1MNIBqgFBVV95cUxPYVVWZ2swX3pKMXBWSk4zekk2NlAtYlBLanZXeWxOVV9hX3Fqcnp3aEhoZlZpSlhNS2twMEtPa1oybnNmekhBVk1MTURETkgwc3FQQ1ZQN1BaLVJqc0EwR05HbjRiT0tmTnlDcC1QM3VvTUtBWWZFYzhRanNScm50QkpjbXhmazd6aXpjamlxSDJtVHJrSmY1NnNHYmhMYzFKUEpSclhZczFMUQ?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BENGALI",
+      "clue": "Language of the latest DeSu7 cinematic feature",
+      "topic": "entertainment",
+      "source": {
+        "title": "DeSu7: Everything to Know About Devs Latest Bengali Movie - Daily Excelsior",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSF9SMjMycGJXUS0xbzZjT1lOb01XcGE2VWYxb3NGblBUaUZ4OTlULUJLNmtDai01STJuaDRDZHVuQ2lRLVdqek5tcDVxZGx4ZWRaMUwyRW9hc0c1cTZKc1drMF9jX21Rd0FVdWRZLUVrMVdIX1RjZGR0UDJnZTJ0NUgxYi01b3I5WjF1UUREN1VkZ9IBlgFBVV95cUxQUUEyamprRzc2azZlYXZwTmthNHJUR0plSnJTcHZsY243Z0RWUk84UDVjMFFkb3lfLV94STRXTEw4MEU0U20zdU00c2VsTFVyT2h6RDlSVHJiY2VZSFk0M1RIdVM5ZzJLUTU5Y19Hc3ZxY0JWRHZoUDhwWlhYNHJSMVcxRWk2RVVfRnJnZGdVU05wcDh1UEE?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ARIJIT",
+      "clue": "Singing maestro Singh making major career choices",
+      "topic": "entertainment",
+      "source": {
+        "title": "2026 in Indian Music: Arijit Singh's Decision, Live Concerts, 'Varuvaaiy' Grammy Nom and More - The Hollywood Reporter India",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWFplVWs0YzcxMFpBbnk4NmlxR0VEY0xSZzJCZXVfMlRqMGM1cWZuQTZxT05lT2dPQkszZnNDcW04RWh6UC1yeFcyLTZtWTBhbjM5VHp2U3RqV0NURjd2TmN2RXVHTVlSdnoydWh5VXdSci1BbFJsWWdQWlJwWHdKVnZEYnRnaWVIS1RzRE9rQnFyNjBHUVBJZ1BSMTdsTkhvVlk1MWhYQXlSLXMyWm55a1Eya0dmaDVpMnl3dV9pU3NzV3lGVVI5TndMVU5OdFFzR0pmU2JhcnVaZVnSAegBQVVfeXFMT0VGa240ZC0wLUhJbndxYnFKTWZoVnJUcG1wdlZhMkZDWjh6LUZUcmhpWEJxdmUxZlNoenJKa190TzJOSVlwMDM5RnY2X2xIUU5KeWhmN3ZnUjVfODg1cFNEZHJtZFljcjg5OWxudy1CNExkU0VBSEhmblI1MjNhdVNySTFDbnJqVUF4M09sX2piZ3dSU3VWd2RxbjJXaG5IRkpFdGwzcEMtM0hOaTRXckN0Nk51d25nc24xTEJlcGIxaTd0RDRJZ1AtYy1sVHRNaU1CbzZ6VU10Z3lIbjRvM2hVaUMySmpMQg?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "NEETU",
+      "clue": "Kapoor caught up in a Dubai gathering controversy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Film Workers' Body Slams Neetu Kapoor, Bollywood Celebrities Over Dubai Gathering With Pakistani Artistes - Open Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaVYwTjF4eV83UG53ZEd5ZE9EQ3piSTZIWHQ4TnZmTXp0MXpMM0t4MGMxSDd2U3h0Vkl0YXZ1cW9RWmlfRk1KUkxSZXN1dWxwSDVoRVdZWUk3TTVNeU91ZWp4amtqNmFEbWo1TUljam5hQmtLVVJIQ2JUdFJXdE5OWlVpT05NOEtnbEpOMEJ1Q1UzcFAtSHNUREllMHltZmhfUUtRY19WdF83Y011bmNwTlMzVFN0YUgxbHl5NG9VUVlBNmQ4OG5kcFJxdUozTEozbFJ4VHlFMmZBb3ZrYnc?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "GIFT",
+      "clue": "Special economic zone experiencing a 700% business surge",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Premium waiver adoption nearly doubles in 2026, GIFT City business up 700% - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZVVCdFgydmhTc25VUkt5Y0o2b05wWXRBUmlKdUdpYV9jaVlvVlFkdVFkQlAwT0RxQm9VcHRYRDN4VjUxQS1PXzV6SW1GLW1OM2JuWnc0amk5Q2FvZFVaU0FaQ2VlS1R5SGpsTmlSTXZkMlpHYmlRLW1TOVZDR0lEZFVJb1lWZFZ1allHYUZ5NS10WHVxNnc0Ni05RF9XejFoQUNNeURkNEg4eHJkUnFNZmJfU0RBaXc4Zjl4Qk52NGozeVZFNHNiTFVxT19XMHlJVV9iR19NMTJqTzhQZG1IcURhQzEtZ9IB6wFBVV95cUxQUkNrOXhZc3VFd2lHNk5mUUVVT0w0VnVnY3laZFp1RXE0N00yTjJOcC1XclBVcjM5bUNLT0I4TW1NdDNISXdZRWZPZk9YRjBMNWk4U1RkSEFZd0d5dkR6ZFVDUFJtMEdFTGRBNml0a2QzU0ZMVl9XOXpIUDhqOXQxQTIwYXBNdmdhQTUtb01SRUJCSENqYllGUW5qamhrRE9XbnlZbEg1cnlxWm5IVGtPRHo1eUFBNlpvMmd2QzdZckljSzVSVDZ0WjZqSW16bzFfYmRKX0tQSHVFZllRTDU2SmlsV3NOcmV3QzJF?oc=5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "DAIKIN",
+      "clue": "Climate control brand undergoing a tech-driven corporate makeover",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How AI powered Daikin’s business transformation - EY",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUctOUVvY1AzUTFIRTg1MUo1NVVxZzN5R3liTnNtSjhSQ3M5dDJ6WThGdENFV0JXQnRRaVk4QTktMjA1MnRBMHpRQ1FISllIbl9DX0VtMTdERzJNcDZ5dElhVkJhbzB5TjV0dFlaQXJUdUdDM3FlVkZVNVRfWHF0Y1FFYWNkeE50OUowRg?oc=5",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "1A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "1D",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGALI"
+        },
+        {
+          "word": "3D",
+          "guess": "ARIJIT"
+        },
+        {
+          "word": "4D",
+          "guess": "NEETU"
+        },
+        {
+          "word": "5A",
+          "guess": "GIFT"
+        },
+        {
+          "word": "6A",
+          "guess": "DAIKIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGALI"
+        },
+        {
+          "word": "3D",
+          "guess": "ARIJIT"
+        },
+        {
+          "word": "4D",
+          "guess": "NEETU"
+        },
+        {
+          "word": "1A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "2A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "5A",
+          "guess": "GIFT"
+        },
+        {
+          "word": "6A",
+          "guess": "DAIKIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GIFT"
+        },
+        {
+          "word": "6A",
+          "guess": "DAIKIN"
+        },
+        {
+          "word": "1A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "1D",
+          "guess": "BOLLYWOOD"
+        },
+        {
+          "word": "2A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "2D",
+          "guess": "BENGALI"
+        },
+        {
+          "word": "3D",
+          "guess": "ARIJIT"
+        },
+        {
+          "word": "4D",
+          "guess": "NEETU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

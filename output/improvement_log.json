@@ -1,0 +1,212 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-23",
+    "scores": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 5
+    },
+    "gave_up": {
+      "sports_fan": true,
+      "entertainment_fan": true,
+      "current_affairs_fan": false
+    },
+    "diagnosis": "Both the sports fan and entertainment fan struggled, solving only 3 words each due to overly challenging clues outside their domains. We need to make the clues significantly easier across all topics to help all personas reach the 5-6 word target.",
+    "changes": "Shifted all clue difficulties to 'easy' and simplified the clue style to help low-scoring personas solve more words.",
+    "strategy_after": {
+      "topic_targets": {
+        "sports": 2,
+        "entertainment": 3,
+        "current_affairs": 2,
+        "other": 1
+      },
+      "clue_difficulty": {
+        "sports": "easy",
+        "entertainment": "easy",
+        "current_affairs": "easy",
+        "other": "easy"
+      }
+    }
+  },
+  {
+    "round": 1,
+    "news_date": "2026-12-30",
+    "scores": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "diagnosis": "All personas solved 8 out of 8 words, which means the current puzzle is too easy across the board. We need to increase clue difficulty and introduce more specific wordplay.",
+    "changes": "Balanced topic distribution to two per category, increased clue difficulty to medium and hard, and adopted a more nuanced, wordplay-driven clue style to lower the solve count to the target range of 5-6.",
+    "strategy_after": {
+      "topic_targets": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "clue_difficulty": {
+        "sports": "medium",
+        "entertainment": "medium",
+        "current_affairs": "hard",
+        "other": "medium"
+      }
+    }
+  },
+  {
+    "round": 1,
+    "news_date": "2026-12-23",
+    "scores": {
+      "sports_fan": 1,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 5
+    },
+    "gave_up": {
+      "sports_fan": true,
+      "entertainment_fan": true,
+      "current_affairs_fan": false
+    },
+    "diagnosis": "The puzzle was far too difficult for the sports and entertainment fans, while the current_affairs fan hit the target range. We need to drastically simplify the clues and ensure an even topic distribution so every persona can reach the 5-6 word goal.",
+    "changes": "Set all clue difficulties to easy, simplified the clue-writing style to be completely direct and transparent, and enforced a strict 2-2-2-2 topic distribution.",
+    "strategy_after": {
+      "topic_targets": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "clue_difficulty": {
+        "sports": "easy",
+        "entertainment": "easy",
+        "current_affairs": "easy",
+        "other": "easy"
+      }
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-24",
+    "scores": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "diagnosis": "Every persona solved all 8 words because the clues were far too direct and the puzzle heavily over-indexed on current affairs. We need to introduce harder difficulties and a cryptic, wordplay-heavy style to bring the solve counts down to the 5-6 target range.",
+    "changes": "Raised clue difficulties to hard, introduced a cryptic and wordplay-driven clue style, and restored the strict 2-2-2-2 topic distribution to challenge all personas down to the 5-6 solve target.",
+    "strategy_after": {
+      "topic_targets": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "clue_difficulty": {
+        "sports": "hard",
+        "entertainment": "hard",
+        "current_affairs": "hard",
+        "other": "hard"
+      }
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-25",
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "gave_up": {
+      "sports_fan": true,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "diagnosis": "The puzzle was too difficult, with all personas solving only 4 words, and the topic distribution failed to maintain the required 2-2-2-2 balance.",
+    "changes": "Adjusted clue difficulty to medium, simplified the clue style for better accessibility, and enforced the strict 2-2-2-2 topic distribution.",
+    "strategy_after": {
+      "topic_targets": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "clue_difficulty": {
+        "sports": "medium",
+        "entertainment": "medium",
+        "current_affairs": "medium",
+        "other": "medium"
+      }
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-26",
+    "scores": {
+      "sports_fan": 8,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": true,
+      "current_affairs_fan": false
+    },
+    "diagnosis": "The puzzle failed the balance goal: sports_fan (8) and current_affairs_fan (7) found it too easy, while entertainment_fan (4) struggled due to off-target topic distribution.",
+    "changes": "Re-established the strict 2-2-2-2 topic distribution, raised clue difficulties to hard for three categories to challenge high scorers, and kept other at medium for accessibility.",
+    "strategy_after": {
+      "topic_targets": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "clue_difficulty": {
+        "sports": "hard",
+        "entertainment": "hard",
+        "current_affairs": "hard",
+        "other": "medium"
+      }
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-27",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "diagnosis": "The topic distribution drifted from the required 2-2-2-2 balance, causing the sports_fan and current_affairs_fan personas to exceed the 5-6 solve target.",
+    "changes": "Strictly re-enforced the 2-2-2-2 topic distribution across all four categories, maintaining hard difficulties for three domains and medium for 'other' to precisely target the 5-6 solve range.",
+    "strategy_after": {
+      "topic_targets": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 2,
+        "other": 2
+      },
+      "clue_difficulty": {
+        "sports": "hard",
+        "entertainment": "hard",
+        "current_affairs": "hard",
+        "other": "medium"
+      }
+    }
+  }
+]

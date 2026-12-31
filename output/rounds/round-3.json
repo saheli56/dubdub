@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-25",
+  "grid": [
+    "HAILSTORM",
+    "#####I###",
+    "#OUTAGE##",
+    "P####H###",
+    "I##ACTOR#",
+    "T####R##T",
+    "CHRONOS#O",
+    "H####P##S",
+    "##SCREENS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "HAILSTORM",
+      "clue": "Frozen precipitation warning issued by meteorologists.",
+      "topic": "other",
+      "source": {
+        "title": "IMD Weather Today, December 26, 2026: Heavy Rain, Snowfall and Hailstorm Alert in Several States; Check State-Wise Forecast - Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRjQ3MndZVFM4dUFGbEJ4cWZYQUtjVjRCRmktSU5jYTIzaGNIdlhZajBZRVZMaWtBSFF0ZlpYVVFhOXhBcTJkR2VtVGFNVkF1OE85aVVSalpWV19vZGxTM2llQzJidVVrR0tXd2prVGM4TDY5aG1NalE0OC0xc1VvTVQxR1FxX2JPMjNsaGNRSWptZVNJY1R4ZGZzNDk4RzE1YlU5Y2Y2anhkVjV6WlB4N0V4WnVfdXNjOVZOV3BNanV4ckhULUFKVHBxNkcycENDM0Z2bG9lR1dDeVFzcnVvbXFBR3FOZjBnS2tQSzB3Mm1iYUNEbTJvRlpWMnRvRF85LTlDRUJn0gGMAkFVX3lxTE1hOGtSSWlHT0Q0dDJpYmQyN1RkMzJibDZSRjhnb01tTnEzM1QxNVQ3ZHlHVjR3UUNvMTM3VVk4TDZHUzdRRElJY0lmQ0lnOEt0c0lMUmdNUE9LdmxWWS02SWxXTHBNb0NhM0xVTHpMMnBjLWZ1T01kOGZIamFmeDBESG9sZjBmN0JjVmUwRWFLTm5mQXRyYUN5ZVBuZVUwdkVTVU9oeElBM282a00yeUtTS25IYmhia2dmQlpncS1nRlZLaVF0ekVTZ3NFdW9wenNMczZDbC1sV3BIQmdJTUkyT0NXV1UzZmw3UVU5dkgwdkxSdk9lMnpMZnZfZTNTYkJCS1NSLUZXWXNUVWk?oc=5",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "TIGHTROPE",
+      "clue": "Metaphorical high wire for diplomatic balancing acts.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina's Exile Politics: Dhaka's Conundrum, Strategic Tightrope for India - The Quint",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN2oyNGJDRWp0QldwakRYbXg5Q1pZM1BkX203OC1BWEJLZjNQSDkzbUNNWm82VlMyREtpT2J5bWUtaTBBMXAxWEdJaTRvcHh1dkZrY0tWdTRvdHJlLUZOeVVRbTN3RHdSY3p5NjdNN1NrVU9xNjFJSVRJWGxQem5XOFYxUmxaQmNocXUybzI1Z2tZSDhKa3N4StIBpgFBVV95cUxQblp2aV9QNTdhLTF4ZDcySjJGNDBtXzVCZGN4NFRXYngyd29qSkJINzNUSE56QjZ4eVV2V19nLWUyN0ZxRGltSE9TbGxYX0ZRWDVRZlJXNFJnUTc0d1Q0Z2dIR3k3UXZXS1JHMjI3NmxuNzJ3X2s1Zno4RWp3cFdfZ3I4NzI1SnVOZXMwdzgyOVBTOWpMWllESmp3Zkxvdjc4YnRDLVBn?oc=5",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "OUTAGE",
+      "clue": "Loss of power caused by winter storms.",
+      "topic": "other",
+      "source": {
+        "title": "Thousands of flights disrupted, power cut due to US storms: The latest - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEJfY2dzQzkyX3hkS3lqQy12TE9mcVI2TDJRSmtIMUY2M0pIdmJHZnFOYjNLbTBtNTVxNW1LVERCRjlxN1FEalQyTlVwWjh2bzJWbHI5NmkyMFdtTURzTWh2bUF0MDItUEhpaDItTFBfQUxueUZvUm00dnZDclFpcUZiUEZTMk95YjNlZGtrR19HZmtCS1FhVjBfLXZ6dlU3bTZ5b1lBZkN0SWxZYkHSAbMBQVVfeXFMTUZCa05UTGJ6QURCZnpERmxaMmhxTHAxbjRfcjFBU3ppM3ZRRGk2d3ZqTG1XZVZELW5SVDBhNWw1SDQ0d1lEVVd2ZUtTWURHdWxLVVJid2tyY0plLUd1R3ZYZ3FQVHg3U1FDOVVlMlA4S3VkMkV4N3BQVkhDemp2a1dUVkNfdUF4RlJOcWpveVFMcDF3aV9ha3RBM0tWMU1sQ0toX3JCeV9rZXNpQW1hdEtUeVU?oc=5",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "PITCH",
+      "clue": "Prepared strip of turf scrutinized by visiting teams.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa warn of 'green mamba' pitch for second England Test as home side suffer Lungi Ngidi blow - Sky Sports",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNDRmMElnZDZTOGZiSnpqc2VERmg2NFQ5ZTYwSlJKbFJSY0hUa2JqVkRhNkNZUlVfNjc1S2NoV0UyOC1hVERGenJOQkRUTXpTemJwbTE3MFJjWXJlLWl4QVlKZVA3M2czbkp4ZFR2VEFnNzlvVTVrVXZnQ1VLZTRVdGxPTEdubFVJYm1QQmJ4WmU2SkY0bkZxZXZtS1p5OUZSLXRTYXBEZEM3ejdTQVFNbVZJME05cmhoWTlOVHlvaGlVMW5qb3ZFNUdBVDNqS3pNeHMwX1JFSEhSMnREYzdoNQ?oc=5",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "ACTOR",
+      "clue": "Performer sharing reflections on schedule and transit.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Abhishek Bachchan on time, travel, and coming home - Condé Nast Traveller India",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGZFSzlNQUxtTzduVXNFcm5QNWk4Sk5vXzZwQ0otdkdKM2FUYWJmcmZNWng4ZmhaTGVMRWZJbEE0RXVpVzNWQW4zMGxteGRRYjE4WWUzSDF0ZE1VYW5vTmIxTTFwdUhpU2NVb014NWVXRlRsaE8tcXZ4c20xbG9IN2FPRFBvMk9lYWc?oc=5",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "TOSS",
+      "clue": "Coin flip that decides who bowls first at the MCG.",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnhaeDdKd1NJbkpZM2czUzM5MjM2MzZFOUtGYVhkY011NUJ2SzUzaWk3b055NzBmcXlxZktGZFhpQVRxN1dNZHhnaFR2VTRqWHJCOW43VkJEY2V5bjhxYXhzTkFtTk5VRzZBbnBYR1JYQzFfTjNiU1NpNmUwc0F1cjFQR2JGRlZDOG5BRVhjalJaWVlUdEVadkxDYkrSAaIBQVVfeXFMTlhwUnNybG55NXU5VFZpckVrbmJLcWpKZ3I5RjN2WjlHTW9yOGFBUXFnWmVRajYza01SU3NaRDBRRjUwT2dFSE5DY2FzRjJsU3dZZkw4X2FfY1Vycm4yT1l1QWFoYi1ucllaYUJpVVZQY3BpOXR6TDZpMnBSUkdOdnRrbUlQWHpRVmpDVjNKdDY1cVZ5NHJIVG8zc1EyVXRTV1BR?oc=5",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CHRONOS",
+      "clue": "Personification of time mentioned by a well-known actor.",
+      "topic": "other",
+      "source": {
+        "title": "Abhishek Bachchan on time, travel, and coming home - Condé Nast Traveller India",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGZFSzlNQUxtTzduVXNFcm5QNWk4Sk5vXzZwQ0otdkdKM2FUYWJmcmZNWng4ZmhaTGVMRWZJbEE0RXVpVzNWQW4zMGxteGRRYjE4WWUzSDF0ZE1VYW5vTmIxTTFwdUhpU2NVb014NWVXRlRsaE8tcXZ4c20xbG9IN2FPRFBvMk9lYWc?oc=5",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SCREENS",
+      "clue": "Digital displays capturing scientific text.",
+      "topic": "other",
+      "source": {
+        "title": "Nisha Susan: My year of forwarding science screenshots - Livemint",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNckFBckduY0x4eGlQeHBldDRXVTBIbHVmXzN6OENsX0RWR2FfN1BfMjhGb0UxYXFLUW16M2R3VUFFZEw4QU5FWjR1NzJQMVNRSWZpZmo2NGtGdF94YXJsSWlWT1lCTk0wSml4cU9RNU15c3UzVHJkVUxmUjZvS0tRWnZsc1g4UXd5eG93TnJjeTlEa0VheW8yUlF1cnRtcVo1aFVRRlc0SUd6M2RsUXpaODJuOVVFRkVrZUw4eXZpVGRsU2hrYUUyOHBJbUEzV3ZQMm9xZdIB2gFBVV95cUxPSThXM2FRNXRHSU9Yc1JVNEhGMUxGNnRGRmdYLS1sX0M5eWRIR0FJMVVNMTZiSVpqQXdMeDk3aXU5YkFvZjJhbjBoazRnczFHcGpya3V3eFVKdnNjMU03QlJQMnV3UldLUVpLc0VQaXNaaFFaM0JIcVdGWGJkX2FXT3pDcUlUeDMtZFY3bUR5NkRWMHZXNk56NWRxM3duWlRBVEdpSTZ4T2M2OHRHLVZ3RkdxTFo4NDN3VVNETkVlMGExY2otOEN2MnBCYi03Wk1hRWo2bzlYTjlmUQ?oc=5",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PITCH"
+        },
+        {
+          "word": "6D",
+          "guess": "TOSS"
+        },
+        {
+          "word": "1A",
+          "guess": "SNOWFALL"
+        },
+        {
+          "word": "2D",
+          "guess": "TIGHTROPE"
+        },
+        {
+          "word": "3A",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ABHISHEK"
+        },
+        {
+          "word": "1A",
+          "guess": "SNOWFALL"
+        },
+        {
+          "word": "2D",
+          "guess": "TIGHTROPE"
+        },
+        {
+          "word": "3A",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "4D",
+          "guess": "PITCH"
+        },
+        {
+          "word": "6D",
+          "guess": "TOSS"
+        },
+        {
+          "word": "7A",
+          "guess": "BACHCHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "SCREENSHOTS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TIGHTROPE"
+        },
+        {
+          "word": "1A",
+          "guess": "SNOWFALL"
+        },
+        {
+          "word": "3A",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "4D",
+          "guess": "PITCH"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "TOSS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

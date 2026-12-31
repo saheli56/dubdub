@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#BACTERIA",
+    "B##L#####",
+    "ALJAZEERA",
+    "V##R###H#",
+    "U#KING#O#",
+    "M##V###D#",
+    "A#KASHMIR",
+    "###T###U#",
+    "FAREYE#M#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BACTERIA",
+      "clue": "Microscopic organisms genetically modified to log biological shifts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New technology enables gut bacteria to record environmental changes in their DNA - Phys.org",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOW5lMThEWkQwVXY4Rm1MVC1iclhMQnBXcU81OUJOOVdHbWNlYWE5YjhjMjJCS2xEbVZJTy1mR09PNDV5RWxwS0ZidnNGSTlyenBtWXIxa2R2ZDkzMXVleXdHSEozRVlRUXk0NmhTQ05BNC1PSnBTOUJDeVpHRFRfUjZJbi0tcWc?oc=5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "CLARIVATE",
+      "clue": "Organization responsible for freezing database additions on their research platform",
+      "topic": "other",
+      "source": {
+        "title": "Hold on new Web of Science content - Clarivate",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZX0Y2SzNoNmZ4UjhEc1BQTjFscXh5YVVyak1PQzlNVmR3WEdrN2h5X3ZtWk8tUEVtcElrS1pESnhJZ01NVjQ3SGpSQXpacUdyOTFwZFBzNHN1WXFKdWVyVThQUkEzUmhCYmVJSV9Qdw?oc=5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BAVUMA",
+      "clue": "Skipper steering the Proteas through an English limited-overs challenge",
+      "topic": "sports",
+      "source": {
+        "title": "Bavuma leads strong South Africa ODI squad against England - ICC",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTdyc1VLejJ6dE9DOG1xdEVYN3k4eVJRZFVmMFRubWc1UkxYa3M0VmNXdFI1ejFmWHZ0Z0ZNUkdlT242d0FyaXhfcE81OHJxX1lTRlZ0OExHS0lzbmN2QnRxSG1hZmtGZWI1OHZQVWRXNzZSNzMwNTk2cC04RGRUNjNHV2xzMWtaOWd3a2hkc3RKSHk0WVZ2aUpqVFNCQXdEY280WUx2MmI3UVpMNWtnbnRvY2ZIQk9SZjZTc0JQaDVDbUtnTEVVVmJR?oc=5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ALJAZEERA",
+      "clue": "Media outlet reporting on the fingerprint of global warming in weather anomalies",
+      "topic": "other",
+      "source": {
+        "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkZUdnAxNEU4VTdGVkxJcnhYdlVHMmt3OFdFRGNkS1J5c183YWV1V3J0cVVzYUczVkRfZTVVbjVLWUxZRVBGZThDb2tiWERqU2JMbm4zclRwSkhXVXB0TC1QdkVoYVBrXzJkYTV5OUdiaE1Ya0hINlRUSGlGLUg0UHFFTG1EZS1NYlJHZVFkeTJMNkp6SXlYMkppejd4WWgzOFRwQmdmdFFRWm5IRU11OFF6Y9IBuAFBVV95cUxNaUFEbVdzd2dfb25wdWZZYTRHNUJlYnV6NHJ3WG5IYkZkNmstc0Mwd2pXTFRPcjJST2dfaEs5ZzhoZERJbDdGWWl6RG1Ld0dVU3UwLXNoRDJoaWhqeHZPRVVzRWVjd1B1ZEhZWnVUZE9wZUFQMW52Ulg5aDVMRHMtUGpTd2FuYXhaRUdrdVpVS1lKZTd2bVhqWjBjSzZJbmoyTVVvc0RpekFzemhUN2pNZmhkNjhTc2Jf?oc=5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "RHODIUM",
+      "clue": "Group assessing sluggish growth figures across the Asian mainland",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China’s Economy: Barely Growing in 2026, Same or Worse in 2027 - Rhodium Group",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkhlTjd5Q1dfcmJVVExkVEdtRkhVVGRUdlllSWlNZnp2T1poSkJVYkh5eE16MFg5TkpGWEtWTnhwclF5amo4Nk9iYklRalpYQ0s1WXJNM0JabGE4cTZ4cEFzWWF3UUd5S3pMcFU2ZnUzbzJ1aVFEUVBlVjROdFFkc2M2WGpDeUNsYldIQklR?oc=5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "KING",
+      "clue": "Cinematic royal whose three-hour runtime faced heavy reader critique",
+      "topic": "entertainment",
+      "source": {
+        "title": "Readers Write In #1240: King Movie Review: Shah Rukh Khan’s Star Power Fails to Save This 3-Hour-17-Minute Film - Baradwaj Rangan",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUkZsTXNPb3puckw4RzdBZ1BOS3RGdnQzejc0dFBhZ1RZbF9ZdXYzdFY1ZjZlS2dqWDBscFptU1JfSlBrM3o1MnRVd3BGZDdaUm82RVZscEhiWWZ4SU94TjlUY2x5ZW9rSUljc0hza0ZxbmJMQlFBZzV5X1hVTV9XVzBHSW1meVJfWjdLUnRta3I1cVRPS2RTWm8tTkRBVGJTXzZFS1M5clYtMmxQVU9jZ2ljZEtibEhfcUp5NnpraFBiaWdaX0RpSy11MGRib3BJcWlVX0xHVVA5eU8tdUZMNmdfNExFem44WTNoNA?oc=5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "KASHMIR",
+      "clue": "Northern region hit by a tragic avalanche and heavy seasonal snowfall",
+      "topic": "other",
+      "source": {
+        "title": "Daily weather tracker: 13 dead as heavy snowfall hits Kashmir; dense fog grips northern India - Down To Earth",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlFkaE81ZjZFd051VHF3WTV1eV9heUFxeEZZNlUwTjdTZkR3NHZ6dXJyZUt4RElRT3BIVzhrWXhxU2p6MnpoYlROWEN6YnRUNllpZ3hGaEh2OFhTT2dkMFBMSjVFaUVrazV6WGQyX09jQ2pEcWc5WlNMTFBkeUVxZndZckY4NUlNbkZ0Yy1tQTVHLWdBRmItU0sxalZMZWxHSXpwRUk3bFFURkt6WUt3dHZfVGk1OG40VnFaNjYtZW1rbWNFWHFSb1lLQk5FcG1rTTBz0gHgAUFVX3lxTFA1ZG9yRG0wSWRZck91ZnQ3ckJwc0EzUHlQcTVia0lUUkxMVVV1TGZpVEYwUnlRUFhUWjMzWkVEanVoY3UxOWNlLWVNZnVMaU8tck9HSVVIMk5NY202YVNXdk5MNUgwdUJoSE5SNEFvNjRrZ3pqVGxSZ245OFdwcDVINndfWi1vM1lKSHFwaEFLWW0xc3ZPTWJEM2tFUTRDcXdzRWdfMHJaUzEyMG8wR1BSNHVqMUxHeXZLeVJTdHBCV0VJWDZ2MU80d3hGcDJLMFFQejhLVy1FQnRMbVdTX0lZ?oc=5",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "FAREYE",
+      "clue": "Logistics tech firm drawing up draft papers for its upcoming share offering",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FarEye IPO Plans Take Shape as Delivery Technology Company Files Draft Papers for 4.81 Crore Shares - Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOUZqN2FGZEZYS29UWk9fNXhSeVlWU0l0TXhtbUJHaU5DT0NYWXVxTjlycV8wRkNVbTBtRktCMDlSZmdubHVEQUdVdFhNWkhkdW5hQ09aZmh1ZFdZSnFlLWdJWnN6UVBvVnBEMndtczlqQ3AtUl9lNGQ1Zm5SR1RCTnUwWUNYT25wQXJ2UllvUFFCWFhqSDZraWtfeUxDLVo2dWU1TjhqMW9iYmw2MUZpb293SVVEZFBDU21MSlZ1enY0N01hWUlVenRMX0Z0OFoz?oc=5",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "1A",
+          "guess": "BACTERIA"
+        },
+        {
+          "word": "2D",
+          "guess": "CLARIVATE"
+        },
+        {
+          "word": "4A",
+          "guess": "ALJAZEERA"
+        },
+        {
+          "word": "5D",
+          "guess": "RHODIUM"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "8A",
+          "guess": "FAREYE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BACTERIA"
+        },
+        {
+          "word": "5D",
+          "guess": "RHODIUM"
+        },
+        {
+          "word": "8A",
+          "guess": "FAREYE"
+        },
+        {
+          "word": "2D",
+          "guess": "CLARIVATE"
+        },
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "4A",
+          "guess": "ALJAZEERA"
+        },
+        {
+          "word": "6A",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "KASHMIR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
