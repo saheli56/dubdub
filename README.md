@@ -10,6 +10,15 @@ cp .env.example .env
 # Add GEMINI_API_KEY (primary) and GROQ_API_KEY (automatic fallback) to .env
 ```
 
+## Live Viewer
+
+Deployed at: `https://dubdub.onrender.com/`
+
+Run locally:
+```bash
+python ui.py
+```
+
 ## Run
 
 1. **Fetch & cache news** (free Google News RSS, no API key needed):
