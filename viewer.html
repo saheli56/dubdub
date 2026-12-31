@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>dubdub — News Crossword</title>
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --surface: #ffffff;
+      --ink: #1c1b18;
+      --muted: #66635b;
+      --line: #ded9ce;
+      --accent: #2f5233;
+      --warn: #9a3412;
+      --cell-dark: #252421;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 32px 24px 64px; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 14px;
+      margin-bottom: 24px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .tabs { display: flex; gap: 18px; }
+    .tab {
+      background: none;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      padding: 4px 0;
+      font-size: 14px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .tab.active { color: var(--ink); border-bottom-color: var(--ink); font-weight: 600; }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    select, button.btn {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      padding: 7px 12px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button.btn:hover { background: #efece5; }
+    .meta { font-size: 13px; color: var(--muted); margin-left: auto; }
+    .puzzle-layout {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 780px) {
+      .puzzle-layout { grid-template-columns: 1fr; }
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(9, 40px);
+      grid-template-rows: repeat(9, 40px);
+      border: 2px solid var(--ink);
+      background: var(--cell-dark);
+      width: fit-content;
+    }
+    .cell {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid #d5d0c5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.03em;
+      user-select: none;
+    }
+    .cell.block { background: var(--cell-dark); border-color: var(--cell-dark); }
+    .cell .num {
+      position: absolute;
+      top: 2px;
+      left: 3px;
+      font-size: 9px;
+      font-weight: 600;
+      color: var(--muted);
+      line-height: 1;
+    }
+    .cell.highlight { background: #e9efe6; }
+    .clues h3 {
+      margin: 0 0 8px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .clue-list { list-style: none; padding: 0; margin: 0 0 20px; }
+    .clue-item {
+      padding: 6px 8px;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .clue-item:hover, .clue-item.active { background: #efece5; }
+    .clue-item .cid { font-weight: 600; margin-right: 6px; }
+    .clue-item .tag {
+      font-size: 11px;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+    .clue-item .src {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .clue-item .src a { color: var(--accent); text-decoration: none; }
+    .clue-item .src a:hover { text-decoration: underline; }
+    .personas {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+    @media (max-width: 780px) { .personas { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 14px 16px;
+    }
+    .card h4 { margin: 0 0 4px; font-size: 14px; text-transform: capitalize; }
+    .score {
+      font-family: Georgia, serif;
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+    .score.ok { color: var(--accent); }
+    .score.off { color: var(--warn); }
+    .small { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+    .attempts { font-size: 12px; display: flex; flex-direction: column; gap: 3px; }
+    .hit { color: var(--accent); }
+    .miss { color: var(--warn); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .prose {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 28px 36px;
+    }
+    .prose h2 {
+      font-family: Georgia, serif;
+      font-size: 19px;
+      margin: 22px 0 6px;
+    }
+    .prose h2:first-child { margin-top: 0; }
+    .prose p, .prose li { font-size: 14.5px; color: #2d2c28; }
+    .hidden { display: none; }
+    .empty { color: var(--muted); font-size: 14px; padding: 24px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>News Crossword Engine</h1>
+      <nav class="tabs">
+        <button class="tab active" data-tab="puzzle">Puzzles</button>
+        <button class="tab" data-tab="progress">Improvement Log</button>
+        <button class="tab" data-tab="about">How It Works</button>
+      </nav>
+    </header>
+
+    <section id="tab-puzzle">
+      <div class="controls">
+        <select id="puzzleSelect"></select>
+        <button class="btn" id="toggleAnswers">Show answers</button>
+        <span class="meta" id="syncMeta">Live sync on</span>
+        <span class="meta" id="puzzleMeta"></span>
+      </div>
+      <div id="puzzleView"></div>
+    </section>
+
+    <section id="tab-progress" class="hidden">
+      <div id="logView"></div>
+    </section>
+
+    <section id="tab-about" class="hidden">
+      <div class="prose">
+        <h2>What this is</h2>
+        <p>Every day, a creator agent reads that day's news and builds a 9×9 crossword with 8 connected words. A separate player agent plays it as three different readers, and the creator adjusts itself based only on how they did.</p>
+
+        <h2>The three readers</h2>
+        <ul>
+          <li><strong>Sports fan:</strong> reads full sports articles, headlines only elsewhere. Quits after 3 misses in a row.</li>
+          <li><strong>Entertainment fan:</strong> reads full film, music, and celebrity articles, headlines only elsewhere. Quits after 4 misses in a row.</li>
+          <li><strong>Current affairs fan:</strong> reads full politics, business, and tech articles, headlines only elsewhere. Quits after 6 misses in a row.</li>
+        </ul>
+
+        <h2>What counts as a good puzzle</h2>
+        <p>Each reader should solve <strong>5 or 6 out of 8</strong> words. Fewer than 5 means it felt too hard; more than 6 means it was too easy.</p>
+
+        <h2>How it improves itself</h2>
+        <p>Across 5 training days, one CLI command runs the loop without manual edits. After each round, the reflector looks at which topics caused misses or early quits and updates <code>strategy.json</code> (topic mix, clue difficulty, and clue-writing style). The final 3 puzzles are generated with that strategy frozen on unseen news days.</p>
+
+        <h2>Why the grid is deterministic</h2>
+        <p>The language model writes the clues and extracts candidate words from the news, while a backtracking solver (<code>grid.py</code>) handles the actual 9×9 layout so connectivity, numbering, and word counts always pass <code>check_puzzle.py</code>.</p>
+
+        <h2>Running it alongside this page</h2>
+        <p>Keep this page open in your browser while running commands in your terminal. It checks for new files every 3 seconds and updates automatically.</p>
+        <pre style="background:#f7f5f0;border:1px solid #ded9ce;padding:12px;border-radius:4px;overflow:auto;font-size:12.5px;">python main.py fetch --dates 2026-12-23 2026-12-24 2026-12-25 2026-12-26 2026-12-27
+python main.py train --dates 2026-12-23 2026-12-24 2026-12-25 2026-12-26 2026-12-27
+python main.py final --dates 2026-12-28 2026-12-29 2026-12-30</pre>
+        <p id="liveStatus" style="font-size:13px;color:#66635b;"></p>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    let indexData = { puzzles: [], log: [] };
+    let currentPuzzle = null;
+    let showAnswers = false;
+    let activeWordId = null;
+
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        ['puzzle', 'progress', 'about'].forEach(t => {
+          document.getElementById('tab-' + t).classList.toggle('hidden', t !== btn.dataset.tab);
+        });
+      });
+    });
+
+    document.getElementById('toggleAnswers').addEventListener('click', (e) => {
+      showAnswers = !showAnswers;
+      e.target.textContent = showAnswers ? 'Hide answers' : 'Show answers';
+      renderPuzzle();
+    });
+
+    document.getElementById('puzzleSelect').addEventListener('change', (e) => {
+      loadPuzzle(e.target.value);
+    });
+
+    let lastSnapshot = '';
+
+    async function refresh(initial = false) {
+      const res = await fetch('/api/index', { cache: 'no-store' });
+      const data = await res.json();
+      const snapshot = JSON.stringify({ p: data.puzzles.map(x => x.path), l: data.log.length, n: (data.news_dates || []).length });
+      indexData = data;
+
+      const time = new Date().toLocaleTimeString();
+      const newsCount = (data.news_dates || []).length;
+      const roundDone = (data.strategy && data.strategy.round_completed) || 0;
+      const syncEl = document.getElementById('syncMeta');
+      if (syncEl) syncEl.textContent = `Synced ${time} · ${newsCount} news days · Round ${roundDone}`;
+      const statusEl = document.getElementById('liveStatus');
+      if (statusEl) {
+        statusEl.textContent = newsCount
+          ? `Cached news dates: ${data.news_dates.join(', ')}`
+          : 'No news cached yet. Run python main.py fetch in your terminal.';
+      }
+
+      if (initial || snapshot !== lastSnapshot) {
+        lastSnapshot = snapshot;
+        const sel = document.getElementById('puzzleSelect');
+        const prev = sel.value;
+        sel.innerHTML = '';
+        indexData.puzzles.forEach(p => {
+          const opt = document.createElement('option');
+          opt.value = p.path;
+          opt.textContent = p.label;
+          sel.appendChild(opt);
+        });
+        if (prev && indexData.puzzles.some(p => p.path === prev)) sel.value = prev;
+        renderLog();
+        if (indexData.puzzles.length && (initial || !currentPuzzle)) {
+          loadPuzzle(sel.value || indexData.puzzles[0].path);
+        } else if (!indexData.puzzles.length) {
+          document.getElementById('puzzleView').innerHTML = '<div class="empty">No puzzles found yet. Run <code>python main.py train</code> first.</div>';
+        }
+      }
+    }
+
+    async function init() {
+      await refresh(true);
+      setInterval(() => refresh(false), 3000);
+    }
+
+    async function loadPuzzle(path) {
+      const res = await fetch('/' + path);
+      currentPuzzle = await res.json();
+      activeWordId = null;
+      renderPuzzle();
+    }
+
+    function wordCells(word) {
+      const set = new Set();
+      for (let i = 0; i < word.answer.length; i++) {
+        const r = word.row - 1 + (word.direction === 'down' ? i : 0);
+        const c = word.col - 1 + (word.direction === 'across' ? i : 0);
+        set.add(r + ',' + c);
+      }
+      return set;
+    }
+
+    function renderPuzzle() {
+      if (!currentPuzzle) return;
+      const p = currentPuzzle;
+      document.getElementById('puzzleMeta').textContent = `${p.puzzle_id} · News date: ${p.news_date}`;
+
+      const startNums = {};
+      p.words.forEach(w => {
+        const key = (w.row - 1) + ',' + (w.col - 1);
+        startNums[key] = parseInt(w.id, 10);
+      });
+
+      const activeWord = p.words.find(w => w.id === activeWordId);
+      const hi = activeWord ? wordCells(activeWord) : new Set();
+
+      let gridHtml = '<div class="grid">';
+      for (let r = 0; r < 9; r++) {
+        for (let c = 0; c < 9; c++) {
+          const ch = p.grid[r][c];
+          if (ch === '#') {
+            gridHtml += '<div class="cell block"></div>';
+          } else {
+            const key = r + ',' + c;
+            const num = startNums[key] ? `<span class="num">${startNums[key]}</span>` : '';
+            const cls = hi.has(key) ? 'cell highlight' : 'cell';
+            gridHtml += `<div class="${cls}">${num}${showAnswers ? ch : ''}</div>`;
+          }
+        }
+      }
+      gridHtml += '</div>';
+
+      const group = (dir) => p.words
+        .filter(w => w.direction === dir)
+        .map(w => `
+          <li class="clue-item ${w.id === activeWordId ? 'active' : ''}" data-wid="${w.id}">
+            <span class="cid">${w.id}</span>${w.clue}
+            <span class="tag">(${w.answer.length}, ${w.topic.replace('_', ' ')})</span>
+            <span class="src"><a href="${w.source.url}" target="_blank" rel="noopener">${w.source.title}</a></span>
+          </li>`).join('');
+
+      const answersById = Object.fromEntries(p.words.map(w => [w.id, w.answer]));
+      const personasHtml = (p.plays || []).map(pl => {
+        const ok = pl.words_solved === 5 || pl.words_solved === 6;
+        const rows = (pl.attempts || []).map(a => {
+          const hit = a.guess === answersById[a.word];
+          const label = a.guess || '—';
+          return `<div class="${hit ? 'hit' : 'miss'}">${a.word}: ${hit ? '✓' : '✗'} ${showAnswers ? label : (hit ? 'solved' : 'miss')}</div>`;
+        }).join('');
+        return `
+          <div class="card">
+            <h4>${pl.persona.replaceAll('_', ' ')}</h4>
+            <div class="score ${ok ? 'ok' : 'off'}">${pl.words_solved} / 8</div>
+            <div class="small">${pl.gave_up ? 'Gave up' : 'Finished all clues'} · target 5–6</div>
+            <div class="attempts">${rows}</div>
+          </div>`;
+      }).join('');
+
+      document.getElementById('puzzleView').innerHTML = `
+        <div class="puzzle-layout">
+          ${gridHtml}
+          <div class="clues">
+            <h3>Across</h3>
+            <ul class="clue-list">${group('across')}</ul>
+            <h3>Down</h3>
+            <ul class="clue-list">${group('down')}</ul>
+          </div>
+        </div>
+        <div class="personas">${personasHtml}</div>`;
+
+      document.querySelectorAll('.clue-item').forEach(el => {
+        el.addEventListener('click', () => {
+          activeWordId = el.dataset.wid === activeWordId ? null : el.dataset.wid;
+          renderPuzzle();
+        });
+      });
+    }
+
+    function renderLog() {
+      const container = document.getElementById('logView');
+      if (!indexData.log || !indexData.log.length) {
+        container.innerHTML = '<div class="empty">No improvement log yet. Run <code>python main.py train</code> to generate 5 rounds.</div>';
+        return;
+      }
+      const rows = indexData.log.map(entry => {
+        const s = entry.scores || {};
+        return `
+          <tr>
+            <td><strong>#${entry.round}</strong><br><span class="small">${entry.news_date}</span></td>
+            <td>${s.sports_fan ?? '—'}</td>
+            <td>${s.entertainment_fan ?? '—'}</td>
+            <td>${s.current_affairs_fan ?? '—'}</td>
+            <td>${entry.diagnosis || ''}</td>
+            <td>${entry.changes || ''}</td>
+          </tr>`;
+      }).join('');
+      container.innerHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th>Round</th>
+              <th>Sports</th>
+              <th>Ent.</th>
+              <th>Current</th>
+              <th>Diagnosis</th>
+              <th>What changed</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>`;
+    }
+
+    init();
+  </script>
+</body>
+</html>
